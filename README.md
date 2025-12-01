@@ -25,16 +25,6 @@ This project recreates a modern creative navigation experience for learning and 
 
 ---
 
-## 📚 Credits
-
-This project is a practice implementation based on the following public YouTube tutorials:
-
-_Olivier Larose_
-
-All code was rewritten manually for educational purposes.
-
----
-
 ## 🏷️ Tags
 
 `nextjs` `framer-motion` `navigation-menu` `animation` `awwwards` `frontend` `ui-ux`
